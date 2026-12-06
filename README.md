@@ -18,8 +18,8 @@
 ##   Lo que se vio en el semestre
 | Bloque / Tema | Enfoque principal |
 | :--- | :--- |
-| Introducción a Python 😥 | Teoría, refuerzo y datos importantes |
-| Lógica y estructuras básicas 😯| Variables, condicionales, ciclos y arreglos |
+| Introducción a Python 😥 | Refuerzo y comienzo en la programacion |
+| Lógica y estructuras básicas 😯| Variables, condicionales, ciclos, arreglos, listas, pilas y colas|
 | Ejercicios y aplicaciones 🧐 | Resolución de Problemas de clases |
 
 ## Como revisar mi repositorio
