@@ -29,3 +29,6 @@
 En la de tareas ya serán directos los programas.📎
 
 Aunque en las Unidades se desglosaran las 4 unidades de la materia, cada una con su archivo .ipynb correspondiente, donde vienen todos los programas que se hicieron durante clases.
+
+Gracias por ver mi repositorio
+ATTE: Luis Eduardo Nieto Sánchez, Alumno de la UAQ
