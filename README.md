@@ -18,9 +18,9 @@
 ##   Lo que se vio en el semestre
 | Bloque / Tema | Enfoque principal |
 | :--- | :--- |
-| Introducción a Python | Teoría, refuerzo y datos importantes |
-| Lógica y estructuras básicas | Variables, condicionales, ciclos y arreglos |
-| Ejercicios y aplicaciones | Resolución de Problemas de clases |
+| Introducción a Python 😥 | Teoría, refuerzo y datos importantes |
+| Lógica y estructuras básicas 😯| Variables, condicionales, ciclos y arreglos |
+| Ejercicios y aplicaciones 🧐 | Resolución de Problemas de clases |
 
 ## Como revisar mi repositorio
 1. Entra a la carpeta **`Mi semestre de Algoritmos`**.
