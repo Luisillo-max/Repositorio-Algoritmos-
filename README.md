@@ -23,7 +23,7 @@
 | Ejercicios y aplicaciones 🧐 | Resolución de Problemas de clases |
 
 ## Como revisar mi repositorio
-1. Entra a la carpeta **`Mi semestre de Algoritmos`**.
+1. Entra a la carpeta **🗂️`Mi semestre de Algoritmos`**.
 2. Se abrirán 2 carpetas (Unidades y Tareas), cada una contiene archivos con extensión .ipyn, siendo las evidencias de lo que se hizo durante el semestre.
 
 En la de tareas ya serán directos los programas.
