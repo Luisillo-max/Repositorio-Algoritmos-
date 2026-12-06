@@ -27,4 +27,5 @@
 2. Se abrirán 2 carpetas (Unidades y Tareas), cada una contiene archivos con extensión .ipyn, siendo las evidencias de lo que se hizo durante el semestre.
 
 En la de tareas ya serán directos los programas.
+
 Aunque en las Unidades se desglosaran las 3 unidades de la materia, cada una con su archivo .ipyn correspondiente, donde vienen todos los programas que se hicieron durante clases.
